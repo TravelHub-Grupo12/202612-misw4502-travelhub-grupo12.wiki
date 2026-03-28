@@ -1,13 +1,8 @@
 
 
-
-
-
-
-
-# Diccionario de 
+# Diccionario de Datos Consolidado: Modelo de Dominio TravelHub MVP
 <img alt="EspecificaciónTecnicaVistaInformación3 0" src="https://github.com/user-attachments/assets/2a34c0da-2456-47eb-9e97-e8ba05b95216" />
-Datos Consolidado: Modelo de Dominio TravelHub MVP
+
 
 Este documento consolida todas las entidades, raíces de agregados y objetos de valor que componen el modelo de dominio del sistema, detallando sus campos, descripciones y ejemplos prácticos.
 
