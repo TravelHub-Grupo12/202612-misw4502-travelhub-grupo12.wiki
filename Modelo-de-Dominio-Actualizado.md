@@ -282,8 +282,8 @@ Esta tabla resume la distribución de responsabilidades, agregados y entidades d
 
 | Microservicio                | Agregados                                                      | Entidades de Dominio (Raíces y Locales)                                            |
 |:---------------------------- |:-------------------------------------------------------------- |:---------------------------------------------------------------------------------- |
-| **PartnerManagementService** | Agregado_Socio<br><br>Agregado_Inventario (Contenido Estático) | Partner, Configuracion_PMS<br><br>Propiedad, Categoria_Habitacion, Media, Amenidad |
-| **SyncService**              | Agregado_Inventario (Contenido Dinámico)                       | Inventario (Dueño de los cupos y la sincronización ARI)                            |
+| **PartnerManagementService** | Agregado_Socio<br><br>Agregado_Inventario (Contenido Estático) | Partner, Configuracion_PMS |
+| **SyncCatalogService**              | Agregado_Inventario (Contenido Dinámico)                       | <br><br>Propiedad, Categoria_Habitacion, Media, Amenidad,Inventario (Dueño de los cupos y la sincronización ARI)                            |
 | **BookingService**           | Agregado_Reserva (Core)<br><br>Agregado_Orquestacion (SAGA)    | Reserva<br><br>Saga_Definition, Saga_Step, Saga_Instance, Saga_Execution_Log       |
 | **SearchService**            | Modelo_Lectura (CQRS)                                          | Search_Index (Proyección de solo lectura optimizada)                               |
 | **PaymentsService**          | Agregado_Reserva (Finanzas)                                    | Pago (Integración con pasarela y estado financiero)                                |
