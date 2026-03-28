@@ -1,6 +1,6 @@
 ## Semana 1
 ### Refinamiento de diagrama de dominio
 * [Explicación del Modelo de dominio refinado semana1](https://youtu.be/6kMvVBlyHIs)
-* [Backlog](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible)
+* [Modelo-de-Dominio-Actualizado](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Modelo-de-Dominio-Actualizado)
 
 
