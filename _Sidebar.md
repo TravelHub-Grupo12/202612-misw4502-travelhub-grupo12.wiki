@@ -5,6 +5,7 @@
 ### Especificación
 * [TravelHub Git Workflow Specification](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification)
 ### Avance Semanal
+* [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart)
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart)
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart)
 
