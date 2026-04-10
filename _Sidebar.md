@@ -9,3 +9,11 @@
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart)
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart)
 
+## Semana 2
+### Especificación
+* [TravelHub Git Workflow Specification](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification)
+### Avance Semanal
+* [Burndown Chart]()
+* [Value Chart]()
+* [Velocity Chart]()
+
