@@ -1,13 +1,18 @@
-El velocity chart permite medir la capacidad del equipo en términos de la cantidad de trabajo completado durante un periodo de tiempo, generalmente expresado en story points. Se enfoca en el valor entregado al negocio, la velocidad refleja el ritmo de ejecución del equipo y su capacidad para transformar esfuerzo en entregables funcionales. En este caso, al encontrarnos a mitad del Sprint 1, se utiliza un enfoque de avance parcial que permite estimar la velocidad en curso, entendiendo que la velocidad real solo se consolida al finalizar el sprint cuando las historias de usuario cumplen con la definición de terminado y se podrá visualizar apropiadamente en la herramienta de Jira.
+El velocity chart continúa siendo una herramienta clave para medir la capacidad del equipo en términos de valor entregado, representado en story points completados a lo largo del tiempo. A diferencia de la semana anterior, en esta segunda semana del Sprint 1 se observa un comportamiento más dinámico en el avance, donde la mayor parte del progreso se concentró hacia el final del periodo, evidenciando una aceleración en la ejecución de las historias de usuario.
 
-Para ello, se construyó una tabla donde se calcula el aporte parcial de cada historia de usuario multiplicando sus story points por el porcentaje de avance reportado. A partir de esto, se observa que las historias con mayor peso, como la búsqueda de hospedaje y la visualización de propiedades, concentran la mayor parte del progreso, alcanzando un total aproximado de 9,8 puntos avanzados sobre un total esperado de 21 puntos para la mitad del sprint. 
+Siguiendo el mismo enfoque de avance parcial, se actualizó la tabla de cálculo considerando el porcentaje de progreso de cada historia. Esto permite reflejar de manera más precisa el estado actual del sprint, incluso cuando varias historias aún no cumplen completamente con la definición de terminado. En este punto, se evidencia que varias historias alcanzaron un nivel de avance significativo, aunque quedaron pendientes principalmente los casos de prueba asociados, los cuales son necesarios para su cierre formal.
 
-<img width="877" height="127" alt="image" src="https://github.com/user-attachments/assets/73a7cdc3-ee44-4848-a44c-8e02fe5d7341" />
+<img width="1068" height="164" alt="image" src="https://github.com/user-attachments/assets/c3ab253d-3b91-492d-8a9b-583ab70d7af6" />
+---
 
-Complementariamente, el seguimiento diario evidencia que, aunque el equipo no ha alcanzado los puntos esperados acumulados en cada día, existe una tendencia de crecimiento constante en la velocidad. Esta desviación frente a lo planeado se explica en gran medida por el esfuerzo invertido en actividades técnicas habilitantes, como la implementación de despliegue continuo y la configuración de infraestructura en AWS, las cuales no se reflejan directamente en la finalización de historias, pero son fundamentales para garantizar la calidad y sostenibilidad del desarrollo en las siguientes iteraciones.
+<img width="458" height="197" alt="image" src="https://github.com/user-attachments/assets/0d87c469-290f-420b-8b2c-4c78b5cd17ac" />
 
-<img width="376" height="166" alt="image" src="https://github.com/user-attachments/assets/4bdf0cdc-9a98-4f67-8d19-e3a00dddddd8" />
+Adicionalmente, el seguimiento diario muestra una mejora en la velocidad respecto a la semana anterior, con un incremento notable en los puntos completados hacia los últimos días del sprint. Este comportamiento es consistente con un proceso de maduración del equipo, donde inicialmente se abordan tareas de configuración, entendimiento y alineación, y posteriormente se logra una mayor eficiencia en la entrega.
+
+Es importante resaltar que, aunque el avance es positivo, aún existen desviaciones frente a lo planeado. Estas se explican, en parte, por la inversión continua en tareas técnicas habilitantes, especialmente relacionadas con despliegue, configuración de entornos y estabilización de la infraestructura. Este tipo de trabajo, al igual que en la semana anterior, no se refleja directamente en la finalización de historias de usuario, pero resulta fundamental para garantizar la calidad, escalabilidad y continuidad del desarrollo en los siguientes sprints.
+
+En general, el desempeño del equipo durante esta semana evidencia un buen nivel de compromiso y colaboración, logrando un progreso significativo en las historias priorizadas, aun cuando algunos elementos necesarios para su cierre definitivo, como validación de algunos casos de prueba, quedaron pendientes para la siguiente iteración.
 
 ---
 
-<img width="453" height="274" alt="image" src="https://github.com/user-attachments/assets/70d4f30c-0573-4d0c-aa83-269ba0a5cd5f" />
+<img width="574" height="320" alt="image" src="https://github.com/user-attachments/assets/3b0cd9d4-2930-4a59-9cd9-b8e39a9fa679" />
