@@ -17,7 +17,7 @@
 * [Burndown Chart]()
 * [Value Chart]()
 * [Velocity Chart]()
-* [Releaseburndown Chart](release burndown)
+* [Releaseburndown Chart](release-burndown)
 * ### Codecoverage Chart
 * [Retrospectiva](retrospectiva)
 
