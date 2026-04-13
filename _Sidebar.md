@@ -15,7 +15,7 @@
 * [Ejecución de pruebas](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas)
 ### Evidencias de cierre sprint
 * [Burndown,Value,Velocity Releaseburndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S2%E2%80%90-Graficos-cierre-Sprint)
-* ### Codecoverage Chart
+* ### [Codecoverage Chart](Codecoverage-Chart)
   * [authservice](authservice-coverage)
   * [booking](authservice-booking)
   * [catalog](authservice-catalog)
