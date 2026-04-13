@@ -13,6 +13,7 @@ De la proyeccion del valor del negocio. En acumulado se ha proyectado para el Sp
 
 <img alt="image" src="https://github.com/user-attachments/assets/eee9fcdb-a200-4fe7-b38a-bd9d1515735d" />
 <img src="https://github.com/user-attachments/assets/ec697a13-c99f-45ad-bfd3-5eaf5b6237ff" />
+
 Al cierre del sprint 1, hemos alcanzado 24 puntos de los 27 proyectados de valor del negocio. La HU Web02 Ver detalle de propiedad, se acumuló para finalizarla en el siguiente Sprint.
 
 
