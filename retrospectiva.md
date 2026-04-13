@@ -31,6 +31,7 @@ El equipo ha identificado que su mayor fortaleza reside en el **apoyo mutuo y la
 * **Procrastinación:** Detener la postergación de elementos críticos y el hábito de dejar entregas pesadas para el último momento.
 * **Reuniones programadas no atendidas:** Eliminar las ausencias sin aviso a reuniones y el incumplimiento de horarios programados para las reuniones.
 
+
 ---
 
 ## 3. Plan de Acción Recomendado
