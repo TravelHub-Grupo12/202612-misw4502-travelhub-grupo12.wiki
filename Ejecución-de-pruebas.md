@@ -8,4 +8,5 @@
 
 # Pruebas E2E
 <img  alt="image" src="https://github.com/user-attachments/assets/d6325a0a-70d8-4da3-b154-d3b55ef36016" />
+<img src="https://github.com/user-attachments/assets/2da69727-6e57-4296-a886-04ef1b73565c" />
 
