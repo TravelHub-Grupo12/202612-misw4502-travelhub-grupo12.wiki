@@ -16,5 +16,12 @@
 ### Evidencias de cierre sprint
 * [Burndown,Value,Velocity Releaseburndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S2%E2%80%90-Graficos-cierre-Sprint)
 * ### Codecoverage Chart
+  * [authservice](authservice-coverage)
+  * [booking](authservice-booking)
+  * [catalog](authservice-catalog)
+  * [mobile](authservice-mobile)
+  * [partner](authservice-partner)
+  * [search](authservice-search)
+  * [userweb](authservice-userweb)
 * [Retrospectiva](retrospectiva)
 
