@@ -10,8 +10,9 @@
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart)
 
 ## Semana 2
-### Especificación
+### Evidencias de avance DevOps
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification)
+* [Ejecución de pruebas](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas)
 ### Avance Semanal
 * [Burndown Chart]()
 * [Value Chart]()
