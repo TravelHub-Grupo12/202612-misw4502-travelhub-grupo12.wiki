@@ -29,7 +29,7 @@ El equipo ha identificado que su mayor fortaleza reside en el **apoyo mutuo y la
 
 ### 🛑 STOP (Dejar de hacer)
 * **Procrastinación:** Detener la postergación de elementos críticos y el hábito de dejar entregas pesadas para el último momento.
-* **Faltas de Compromiso:** Eliminar las ausencias sin aviso a reuniones y el incumplimiento de horarios programados.
+* **Reuniones programadas no atendidas:** Eliminar las ausencias sin aviso a reuniones y el incumplimiento de horarios programados para las reuniones.
 
 ---
 
@@ -39,10 +39,8 @@ El equipo ha identificado que su mayor fortaleza reside en el **apoyo mutuo y la
 | :--- | :--- |
 | **Planificación** | Realizar sesiones de *refinement* más profundas para desglosar subtasks en Jira antes de iniciar el sprint. |
 | **Sincronización** | Establecer un canal o protocolo de "aviso de ausencia" inmediato para reuniones. |
-| **Calidad** | Definir un "Definition of Done" (DoD) que incluya obligatoriamente pruebas unitarias y sincronización con `develop`. |
+| **Calidad** | Actualizar el "Definition of Done" (DoD) que incluya obligatoriamente pruebas unitarias y sincronización con `develop`. |
 | **Seguimiento** | Implementar dos Dailies breves por semana enfocadas exclusivamente en bloqueos y actualización de Jira. |
 
 ---
 
-## 4. Conclusión General
-El equipo está en una etapa donde la **calidad técnica es buena**, pero la **predecibilidad es baja**. Para escalar al siguiente nivel de madurez, el enfoque de los próximos sprints debe ser la **precisión en la estimación** y el **respeto a los compromisos de tiempo**, eliminando la cultura del "último minuto".
