@@ -41,7 +41,7 @@ Este documento resume los compromisos, horarios y estándares técnicos acordado
 Para la asignación de revisores, consultamos el siguiente tablero:
 🔗 [[Matriz de Asignación de PR](https://docs.google.com/spreadsheets/d/1fbFSj7fmYr2PNe-OfkLp6ia-uvrv20d5oYQ5MtWqr8g/edit?usp=sharing)](https://docs.google.com/spreadsheets/d/1fbFSj7fmYr2PNe-OfkLp6ia-uvrv20d5oYQ5MtWqr8g/edit?usp=sharing)
 
-* **Asignación:** El PR se asigna al siguiente compañero disponible según el documento.
+* **Asignación:** El PR se asigna al siguiente compañero disponible con menos carga según el documento.
 * **Revisión:** Los PR deben revisarse a la mayor brevedad posible para no detener el flujo.
 * **Comunicación:** Se requiere una comunicación más ágil y rápida por parte de todos los miembros.
 
