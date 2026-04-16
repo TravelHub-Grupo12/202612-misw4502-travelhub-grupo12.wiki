@@ -32,7 +32,7 @@ Este documento resume los compromisos, horarios y estándares técnicos acordado
 * **Documentación de HUs Complejas:** Como parte del proceso, es obligatorio realizar:
     * Diagrama de secuencia de comunicación de procesos.
     * Contrato de especificación.
-* **Arquitectura:** Revisar constantemente los diagramas de componentes y de dominio.
+* **Arquitectura:** Alinearse con los documentos de arquitectura los diagramas de componentes y de dominio. En caso de cambios deben justificarse en la entrega.
 * **Pruebas Unitarias:** La cobertura mínima obligatoria es del **80%** tanto en el Backend como en el Frontend.
     * *Nota:* Santiago ajustará el pipeline para automatizar esta regla de cobertura.
 * **Integración Continua:** Integrar las *features* a la rama `develop` de manera constante para evitar conflictos grandes.
