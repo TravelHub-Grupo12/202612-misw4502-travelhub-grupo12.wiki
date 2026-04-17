@@ -2,6 +2,7 @@
 ### Refinamiento de diagrama de dominio
 * [Explicación del Modelo de dominio refinado semana1](https://youtu.be/6kMvVBlyHIs)
 * [Modelo-de-Dominio-Actualizado](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Modelo-de-Dominio-Actualizado)
+* [Modelo-de-Componentes-Actualizado](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Modelo-de-componentes-Semana-1)
 ### Especificación
 * [TravelHub Git Workflow Specification](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification)
 ### Avance Semanal
