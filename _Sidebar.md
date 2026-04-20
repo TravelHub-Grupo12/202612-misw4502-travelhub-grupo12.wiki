@@ -33,6 +33,8 @@
 
 [Ejecución de pruebas semana III](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-III)
 
+[Reporte de Cobertura de Código Seman](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Reporte-de-Cobertura-de-C%C3%B3digo-Semana-3)
+
 ### Avance Semanal
 * [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-3)
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-3)
