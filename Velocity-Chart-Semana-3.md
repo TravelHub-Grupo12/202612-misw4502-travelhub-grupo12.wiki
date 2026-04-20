@@ -9,23 +9,7 @@ Las demás historias presentan aportes marginales o nulos, lo que limita el crec
 A diferencia del cierre del Sprint 1, donde se observó una aceleración hacia los últimos días, en esta primera semana del Sprint 2 el ritmo aún es incipiente y no muestra una tendencia clara de incremento significativo en la velocidad.
 
 
-<body link="#467886" vlink="#96607D">
-
-
-Sprint | HU | Titulo | Story Points | Porcentaje   Avanzado | Aporte
--- | -- | -- | -- | -- | --
-Sprint 2 | HU-Movil-06 | Detalle de la   propiedad | 5 | 5% | 0,25
-HU-PH-04 | Gestionar tarifas y   disponibilidad | 13 | 70% | 9,1
-HU-Web-05 | Ver precio total | 3 | 5% | 0,15
-HU-Web-06 | Crear reserva | 5 | 10% | 0,5
-HU-Web-07 | Pagar reserva con   integración | 13 | 5% | 0,65
-HU-Web-12 | Registro viajero | 5 | 0% | 0
-HU-Movil-07 | Detalle del precio   para una reserva | 3 | 60% | 1,8
-HU-Web-02 | Ver detalle de   propiedad | 5 | 80% | 4
-
-
-
-</body>
+<img width="592" height="120" alt="image" src="https://github.com/user-attachments/assets/d5f24196-7c0d-4385-88af-dbc2ef072755" />
 
 ---
 
