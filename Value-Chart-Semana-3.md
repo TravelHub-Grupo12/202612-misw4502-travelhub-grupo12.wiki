@@ -9,21 +9,7 @@ Por otro lado, varias historias clave del flujo de reserva, como crear reserva, 
 En el comportamiento general del chart, se evidencia un crecimiento progresivo pero aún limitado del valor, lo cual es consistente con una etapa temprana del sprint. Sin embargo, a diferencia del Sprint 1, no se observa todavía una aceleración significativa en la entrega de valor.
 
 
-<body link="#467886" vlink="#96607D">
-
-
-Sprint | HU | Titulo | Valor | Porcentaje   Avanzado | Aporte
--- | -- | -- | -- | -- | --
-Sprint 2 | HU-Movil-06 | Detalle de la   propiedad | 2 | 5% | 0,1
-HU-PH-04 | Gestionar tarifas y   disponibilidad | 7 | 70% | 4,9
-HU-Web-05 | Ver precio total | 5 | 5% | 0,25
-HU-Web-06 | Crear reserva | 8 | 10% | 0,8
-HU-Web-07 | Pagar reserva con   integración | 8 | 5% | 0,4
-HU-Web-12 | Registro viajero | 5 | 0% | 0
-HU-Movil-07 | Detalle del precio   para una reserva | 2 | 60% | 1,2
-HU-Web-02 | Ver detalle de   propiedad | 6 | 80% | 4,8
-
-</body>
+<img width="624" height="138" alt="image" src="https://github.com/user-attachments/assets/c46936aa-df31-43d5-a227-fcfe2f1f5121" />
 
 
 ---
