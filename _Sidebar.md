@@ -30,3 +30,5 @@
 
 
 ## Semana 3
+
+[Ejecución de pruebas semana III](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-III)
