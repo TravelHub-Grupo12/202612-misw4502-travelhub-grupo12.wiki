@@ -13,5 +13,13 @@ Corriendo Test:
 
 Web-Partner
 
+Unitarias
+
 <img width="983" height="566" alt="image" src="https://github.com/user-attachments/assets/4060fba9-7972-4da4-86be-719e63891725" />
+
+Pruebas E2E
+
+<img width="1249" height="368" alt="image" src="https://github.com/user-attachments/assets/f5c2a1eb-a870-4324-b960-4e9dc9162dfa" />
+
+
 
