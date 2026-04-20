@@ -27,3 +27,6 @@
 * [Retrospectiva](retrospectiva)
 ### Anexos
 * [Pruebas de rendimiento Busqueda de Hospaje](https://drive.google.com/file/d/1YaIOqaUOuUaUgn-QImcDa-sLD5Q8kIBV/view?usp=sharing)
+
+
+## Semana 3
