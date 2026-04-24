@@ -39,3 +39,24 @@
 * [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-3)
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-3)
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-3)
+
+## Semana 4
+
+### Anexos
+* [Pruebas de rendimiento Detalle habitacion](## Semana 2
+### Evidencias de avance DevOps
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification)
+* [Ejecución de pruebas](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas)
+### Evidencias de cierre sprint
+* [Burndown,Value,Velocity Releaseburndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S2%E2%80%90-Graficos-cierre-Sprint)
+* ### [Codecoverage Chart](Codecoverage-Chart)
+  * [authservice](authservice-coverage)
+  * [booking](authservice-booking)
+  * [catalog](authservice-catalog)
+  * [mobile](authservice-mobile)
+  * [partner](authservice-partner)
+  * [search](authservice-search)
+  * [userweb](authservice-userweb)
+* [Retrospectiva](retrospectiva)
+### Anexos
+* [Pruebas de rendimiento Busqueda de Hospaje](https://drive.google.com/file/d/1YaIOqaUOuUaUgn-QImcDa-sLD5Q8kIBV/view?usp=sharing))
