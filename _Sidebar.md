@@ -47,3 +47,6 @@
 
 ### Anexos
 * [Pruebas de rendimiento Detalle Propiedad Hotel](https://drive.google.com/file/d/1xSovOESZgiDWu9dB0P2CCYZAY8-weToj/view?usp=drive_link)
+
+### Nueva documentación
+* [Plan de release](plan-release)
