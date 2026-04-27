@@ -46,4 +46,4 @@ El equipo ha logrado consolidar una **metodología de revisión por pares (PRs) 
 | **Integración Continua** | Definir un "Hito de Backend" en los primeros 3 días del Sprint para asegurar un ambiente estable. |
 | **Disciplina de Equipo** | Establecer un margen de 5 minutos de espera para reuniones; después de eso, se considera inasistencia. |
 | **Calidad de Git** | Implementar un checklist obligatorio antes de abrir un PR: 1. Sync con develop, 2. Comentarios en commits, 3. Verificación de Criterios de Aceptación. |
-| **Gestión de Entregas** | Establecer un "Soft Deadline" de despliegue a producción 48 horas antes del cierre del Sprint para evitar riesgos de última hora. |
+| **Gestión de Entregas** | Establecer un "Soft Deadline" de despliegue a producción 12 horas antes del cierre del Sprint para evitar riesgos de última hora. |
