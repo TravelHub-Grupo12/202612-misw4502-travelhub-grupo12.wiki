@@ -42,6 +42,9 @@
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-3)
 
 ## Semana 4
+### Pruebas Unitarias
+* [Pruebas Unitarias](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Pruebas-Unitarias)
+
 ### Pruebas E2E
 * [Pruebas E2E](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Pruebas-E2E)
 
