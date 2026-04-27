@@ -57,6 +57,7 @@
 
 ### Anexos
 * [Pruebas de rendimiento Detalle Propiedad Hotel](https://drive.google.com/file/d/1xSovOESZgiDWu9dB0P2CCYZAY8-weToj/view?usp=drive_link)
+* [Accesos Usuario Web Partner](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Accesos-Usuario-Web-Partner)
 
 ### Nueva documentación
 * [Plan de release](plan-release)
