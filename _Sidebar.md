@@ -47,6 +47,8 @@
 
 * [Retrospectiva](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrospectiva-Sprint-2)
 
+### [S4 Codecoverage Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Codecoverage-Chart)
+
 ### Pruebas Unitarias
 * [Pruebas Unitarias](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Pruebas-Unitarias)
 
