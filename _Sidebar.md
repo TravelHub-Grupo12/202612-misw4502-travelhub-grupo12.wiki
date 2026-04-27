@@ -42,6 +42,9 @@
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-3)
 
 ## Semana 4
+
+* [Gráficos de Cierre Sprint](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrospectiva-Sprint-2)
+
 * [Retrospectiva](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrospectiva-Sprint-2)
 
 ### Pruebas Unitarias
