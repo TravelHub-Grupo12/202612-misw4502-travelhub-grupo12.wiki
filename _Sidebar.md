@@ -49,6 +49,8 @@
 
 * [S4 Codecoverage Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Codecoverage-Chart)
 
+* [Release Burndown Chart](https://docs.google.com/spreadsheets/d/1CnSbsz-4rqaOeOKuJr_IH9s-qWK49t6t/edit?usp=sharing&ouid=107308292703805788752&rtpof=true&sd=true)
+
 ### Pruebas Unitarias
 * [Pruebas Unitarias](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S4-Pruebas-Unitarias)
 
