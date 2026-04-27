@@ -1,7 +1,11 @@
 # Burndown Chart
 <img src="https://github.com/user-attachments/assets/119d81c7-9adb-4426-a3ac-0b6215da211e" />
 <img alt="image" src="https://github.com/user-attachments/assets/08f9e166-1c12-4413-b1de-b379a772c85a" />
-<img alt="image" src="https://github.com/user-attachments/assets/5f19586e-e4aa-46b4-8353-a1e16e179329" />
+<img alt="image" src="https://github.com/user-attachments/assets/e982f121-cc9a-4f4f-be6f-912535a6f0a7" />
+
+El equipo completo 6 incidencias de 8 programadas. Equivalen a 34 puntos de 52 programados. Sin embargo, la HUweb07 tuvo importantes que equivalen a 7 puntos más en total aproximadamente se hicieron 41 puntos, mejorando la velocidad del Sprint 1.
+
+Sin embargo, quedan las 2 incidencias pendientes de terminar para el Sprint 3
 
 
 
