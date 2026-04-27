@@ -46,5 +46,6 @@ Para maximizar el valor en futuros sprints, es importante:
 
 # Release burndown chart 
 
+[Release burndown chart ](https://docs.google.com/spreadsheets/d/1CnSbsz-4rqaOeOKuJr_IH9s-qWK49t6t/edit?usp=sharing&ouid=107308292703805788752&rtpof=true&sd=true)
 
 
