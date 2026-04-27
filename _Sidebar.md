@@ -43,7 +43,7 @@
 
 ## Semana 4
 
-* [Gráficos de Cierre Sprint](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrospectiva-Sprint-2)
+* [Gráficos de Cierre Sprint](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/S3-Graficos-Cierre-del-Sprint)
 
 * [Retrospectiva](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrospectiva-Sprint-2)
 
