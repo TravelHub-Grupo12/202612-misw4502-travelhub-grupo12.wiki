@@ -1,6 +1,8 @@
 # Burndown Chart
 <img src="https://github.com/user-attachments/assets/119d81c7-9adb-4426-a3ac-0b6215da211e" />
 <img alt="image" src="https://github.com/user-attachments/assets/08f9e166-1c12-4413-b1de-b379a772c85a" />
+<img alt="image" src="https://github.com/user-attachments/assets/5f19586e-e4aa-46b4-8353-a1e16e179329" />
+
 
 
 # Velocity Chart
