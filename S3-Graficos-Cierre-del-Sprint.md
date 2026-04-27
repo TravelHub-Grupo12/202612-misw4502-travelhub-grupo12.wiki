@@ -7,11 +7,11 @@ Link de velocity en Jira: https://202611-misw4501-proyecto-final-grupo12.atlassi
 
 Durante el Sprint 2 se planificaron 52 puntos de historia, de los cuales se completaron 43,9 puntos, alcanzando aproximadamente un 84% del compromiso total. Este indicador refleja qué tanto del trabajo comprometido fue efectivamente avanzado, independientemente de si genera valor funcional completo.
 
-<img width="877" height="187" alt="image" src="https://github.com/user-attachments/assets/cd1dc027-0671-4971-872c-62641f4ea584" />
+<img width="706" height="156" alt="image" src="https://github.com/user-attachments/assets/b46542dd-2e30-495c-997f-d7f2c34942c9" />
 
 El equipo mostró un progreso constante a lo largo del sprint, con una leve desviación frente a lo planeado desde los primeros días. Aunque hubo recuperación hacia el final, no se logró completar el total comprometido.
 
-<img width="363" height="218" alt="image" src="https://github.com/user-attachments/assets/7d50d960-676f-4865-985c-1406903cc8f0" />
+!<img width="363" height="218" alt="image" src="https://github.com/user-attachments/assets/7d50d960-676f-4865-985c-1406903cc8f0" />
 
 Se identifican como principales factores:
 
