@@ -61,3 +61,14 @@
 
 ### Nueva documentación
 * [Plan de release](plan-release)
+
+
+## Semana 5
+
+[Ejecución de pruebas semana 5](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-5)
+
+
+### Avance Semanal
+* [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-5)
+* [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-5)
+* [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-5)
