@@ -65,7 +65,7 @@
 
 ## Semana 5
 * [Flujo de trabajo y estrategia de versionamiento - Semana 5](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification-Semana-5)
-[Ejecución de pruebas semana 5](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-5)
+*[Ejecución de pruebas semana 5](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-5)
 
 
 ### Avance Semanal
