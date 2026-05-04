@@ -40,11 +40,11 @@ Valida el flujo completo de autenticación del viajero: login, registro y confir
 
 | ID    | Escenario                                        | Resultado |
 |-------|--------------------------------------------------|-----------|
-| A     | Renderiza los elementos principales del login    | ✅ PASS   |
-| B     | Muestra error con campos vacíos                  | ✅ PASS   |
-| C     | Muestra error con correo inválido                | ✅ PASS   |
-| D     | Login exitoso redirige al home                   | ✅ PASS   |
-| E     | Login fallido muestra notificación de error       | ✅ PASS   |
+| A     | Renderiza los elementos principales del login    |  PASS   |
+| B     | Muestra error con campos vacíos                  |  PASS   |
+| C     | Muestra error con correo inválido                |  PASS   |
+| D     | Login exitoso redirige al home                   |  PASS   |
+| E     | Login fallido muestra notificación de error       |  PASS   |
 
 
 
@@ -56,9 +56,9 @@ Valida el flujo completo de búsqueda de alojamiento desde la página principal.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Flujo exitoso: autocompletado + fechas + huéspedes + resultados | ✅ PASS |
-| B     | Búsqueda sin resultados muestra empty state            | ✅ PASS   |
-| C     | Validaciones del formulario al enviar vacío            | ✅ PASS   |
+| A     | Flujo exitoso: autocompletado + fechas + huéspedes + resultados | PASS |
+| B     | Búsqueda sin resultados muestra empty state            |  PASS   |
+| C     | Validaciones del formulario al enviar vacío            |  PASS   |
 
 
 
@@ -70,9 +70,9 @@ Valida la página de detalle de una categoría/habitación.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Renderizado y visualización completa (Happy Path)      | ✅ PASS   |
-| B     | Interacción con acordeón de descripción                | ✅ PASS   |
-| C     | Estado de carga (skeleton) durante fetch               | ✅ PASS   |
+| A     | Renderizado y visualización completa (Happy Path)      |  PASS   |
+| B     | Interacción con acordeón de descripción                |  PASS   |
+| C     | Estado de carga (skeleton) durante fetch               |  PASS   |
 
 ---
 
@@ -82,9 +82,9 @@ Valida los escenarios de error al intentar crear una reserva desde la página de
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Muestra mensaje claro cuando la categoría no existe (404) | ✅ PASS |
-| B     | Informa falta de disponibilidad (409)                  | ✅ PASS   |
-| C     | Error genérico de servidor (500)                       | ✅ PASS   |
+| A     | Muestra mensaje claro cuando la categoría no existe (404) |  PASS |
+| B     | Informa falta de disponibilidad (409)                  |  PASS   |
+| C     | Error genérico de servidor (500)                       |  PASS   |
 
 
 ---
@@ -95,9 +95,9 @@ Valida el carrito de reserva con formulario de huéspedes, cálculo de precio y 
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Carga correcta de datos de reserva y catálogo          | ✅ PASS   |
-| B     | Validación del formulario de huéspedes                 | ✅ PASS   |
-| C     | Confirmación de reserva y redirección al pago          | ✅ PASS   |
+| A     | Carga correcta de datos de reserva y catálogo          |  PASS   |
+| B     | Validación del formulario de huéspedes                 |  PASS   |
+| C     | Confirmación de reserva y redirección al pago          | PASS   |
 
 
 ---
@@ -108,9 +108,9 @@ Valida la página de gestión de reservas del usuario con filtros y acciones.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Renderizado inicial y carga de datos (Happy Path)      | ✅ PASS   |
-| B     | Filtros por estado (Confirmadas / Pendientes / Canceladas) | ✅ PASS |
-| C     | Cancelación de reserva desde la lista                  | ✅ PASS   |
+| A     | Renderizado inicial y carga de datos (Happy Path)      |  PASS   |
+| B     | Filtros por estado (Confirmadas / Pendientes / Canceladas) |  PASS |
+| C     | Cancelación de reserva desde la lista                  | PASS   |
 
 
 ---
@@ -121,9 +121,9 @@ Valida la pantalla de resumen/estado de una reserva específica.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Resumen de reserva confirmada                          | ✅ PASS   |
-| B     | Resumen de reserva pendiente                           | ✅ PASS   |
-| C     | Manejo de reserva no encontrada                        | ✅ PASS   |
+| A     | Resumen de reserva confirmada                          |  PASS   |
+| B     | Resumen de reserva pendiente                           |  PASS   |
+| C     | Manejo de reserva no encontrada                        |  PASS   |
 
 ---
 
@@ -141,10 +141,10 @@ Valida el flujo de inicio de sesión del socio.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Login exitoso redirige al Home y almacena tokens       | ✅ PASS   |
-| B     | Login con credenciales incorrectas muestra error       | ✅ PASS   |
-| C     | Login con campos vacíos muestra validaciones           | ✅ PASS   |
-| D     | Redirección automática si ya hay sesión activa         | ✅ PASS   |
+| A     | Login exitoso redirige al Home y almacena tokens       |  PASS   |
+| B     | Login con credenciales incorrectas muestra error       |  PASS   |
+| C     | Login con campos vacíos muestra validaciones           |  PASS   |
+| D     | Redirección automática si ya hay sesión activa         |  PASS   |
 
 
 
@@ -156,10 +156,10 @@ Valida el dashboard principal del socio incluyendo carga de perfil y estados.
 
 | ID    | Escenario                                              | Resultado |
 |-------|--------------------------------------------------------|-----------|
-| A     | Muestra perfil del usuario con hotel asignado          | ✅ PASS   |
-| B     | Muestra mensaje cuando el usuario no tiene hotel       | ✅ PASS   |
-| C     | Muestra error si falla la carga del perfil (500)       | ✅ PASS   |
-| D     | Muestra estado de carga mientras se obtiene el perfil  | ✅ PASS   |
+| A     | Muestra perfil del usuario con hotel asignado          |  PASS   |
+| B     | Muestra mensaje cuando el usuario no tiene hotel       |  PASS   |
+| C     | Muestra error si falla la carga del perfil (500)       |  PASS   |
+| D     | Muestra estado de carga mientras se obtiene el perfil  |  PASS   |
 
 ---
 
