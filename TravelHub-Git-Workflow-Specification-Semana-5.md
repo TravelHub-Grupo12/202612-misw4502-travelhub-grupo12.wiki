@@ -66,3 +66,9 @@ Formato: `<tipo>[ámbito]: <descripción>` (ej., `feat(user-nav): add responsive
 - Ramas de vida corta (<2 semanas).
 - Nombres de ramas: `feature/JIRA-123-descripcion-corta`.
 - CI/CD: Validar (lint) commits, probar en PRs, construir en etiquetas (tags).
+
+# Versionamiento en nuestras aplicaciones
+
+Nuestras aplicaciones buscan mostrar la versión en la que se trabaja de acuerdo a lo definido en nuestras políticas, por ejemplo, en el aplicativo móvil se puede visualizar la última versión desplegada
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a22cc00-d30b-416b-a79b-c4212a1713e8" />
