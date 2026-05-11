@@ -11,3 +11,7 @@ Uno de los aspectos más relevantes de esta iteración es que la velocidad alcan
 A una semana del cierre del Sprint 3, el proyecto ya refleja una plataforma funcional mucho más cercana a la visión objetivo de TravelHub, con capacidades reales tanto para viajeros como para hoteles y procesos operacionales
 
 <img width="363" height="218" alt="image" src="https://github.com/user-attachments/assets/81e246e1-0acc-4504-b296-22cf954d993e" />
+
+La semana 2 del Sprint 3 evidencia un estado muy positivo del proyecto pues el equipo mantiene una velocidad superior a la esperada y las funcionalidades críticas del MVP ya están ampliamente avanzadas.
+
+Así mismo, el ritmo de ejecución es estable y sostenible y las integraciones complejas muestran alto nivel de madurez.
