@@ -1,8 +1,6 @@
 # Especificación de Flujo de Trabajo de Git y Versionado de TravelHub
 
 
-# Versionamiento en nuestras aplicaciones
-
 Esta semana se incluyeron las versiones de las aplicaciones en los front. En el cierre del Sprint 3 generaremos el release para colocar la versión según la estrategia de versionamiento. Actualmente se está tomando la versión de la rama desplegada.
 
 
@@ -17,7 +15,7 @@ Esta semana se incluyeron las versiones de las aplicaciones en los front. En el 
 
 
 
-# Detalle del flujo
+# Detalle de estrategia de versionamiento
 ## Resumen
 Este documento describe el flujo de trabajo de ramas de Git, el esquema de versionado y las convenciones de commit para el proyecto TravelHub. Seguimos el estándar GitFlow con una estructura y nomenclatura de ramas personalizada. El versionado utiliza Versionado Semántico (SemVer) con sufijos específicos por área como `-mobile` o `-web`. Todos los commits deben adherirse a la convención de Commits Convencionales.
 
