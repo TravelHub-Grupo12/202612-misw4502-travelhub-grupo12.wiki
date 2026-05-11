@@ -5,10 +5,9 @@
 
 Esta semana se incluyeron las versiones de las aplicaciones en los front. En el cierre del Sprint 3 generaremos el release para colocar la versión según la estrategia de versionamiento. Actualmente se está tomando la versión de la rama desplegada.
 
-<img alt="image" src="https://github.com/user-attachments/assets/5a22cc00-d30b-416b-a79b-c4212a1713e8" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/504da6c8-47c3-4741-b674-83590611242f" />
-
+<img alt="image" src="https://github.com/user-attachments/assets/30ea2a79-fab5-48b8-be71-19a96ea6a371" />
 
 
 
