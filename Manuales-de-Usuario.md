@@ -18,9 +18,7 @@ Manual de uso de la aplicación móvil para operación y consulta desde disposit
 
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Proyecto | TravelHub
 -- | --
 Tipo de documento | Manuales de Usuario
@@ -29,6 +27,3 @@ Estado | Vigente
 Elaborado por | Equipo de Desarrollo
 Fecha | Mayo 2026
 
-</body></html><!--EndFragment-->
-</body>
-</html>
