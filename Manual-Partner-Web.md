@@ -64,7 +64,8 @@ La pantalla principal permite visualizar información general de la operación.
 * Notificaciones importantes.
 
 
-<img width="1906" height="890" alt="image" src="https://github.com/user-attachments/assets/9d93f187-ec8d-4040-b316-0eced9ae9003" />
+<img width="1295" height="895" alt="image" src="https://github.com/user-attachments/assets/de317e83-3fec-4180-a3b7-bb6f9bfba116" />
+
 
 
 
