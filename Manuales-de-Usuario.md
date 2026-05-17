@@ -8,7 +8,7 @@ Los manuales incluyen procedimientos básicos, descripción de funcionalidades y
 
 ### Plataformas Web:
 
-**User Web**
+[Manual User Web](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manual-User-Web)
 
 Manual dirigido a usuarios finales para la gestión de reservas, consultas y funcionalidades generales del portal.
 
