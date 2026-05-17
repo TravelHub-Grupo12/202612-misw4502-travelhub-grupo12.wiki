@@ -87,7 +87,7 @@
 
 
 ## Semana 7
-* [TravelHub Git Workflow Specification Sem](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Specification-Semana-7)
+* [TravelHub Git Workflow Semana 7](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/TravelHub-Git-Workflow-Semana-7)
 * [Ejecución de pruebas semana 7](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-7)
 * [Manuales de Usuario](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manuales-de-Usuario)
 
