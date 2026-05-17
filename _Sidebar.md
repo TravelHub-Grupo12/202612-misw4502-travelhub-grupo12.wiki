@@ -89,5 +89,7 @@
 ## Semana 7
 
 
+* [Manuales de Usuario](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manuales-de-Usuario)
+
 ### Avance Semanal
 
