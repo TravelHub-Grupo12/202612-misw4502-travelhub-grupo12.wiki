@@ -12,7 +12,7 @@ Los manuales incluyen procedimientos básicos, descripción de funcionalidades y
 
 Manual dirigido a usuarios finales para la gestión de reservas, consultas y funcionalidades generales del portal.
 
-**Partner Web**
+**[Manual Partner Web](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manual-Partner-Web)**
 
 Manual orientado a hoteles, aliados y operadores para la administración de disponibilidad, tarifas, reservas y procesos operativos.
 
