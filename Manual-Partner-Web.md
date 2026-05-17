@@ -193,5 +193,59 @@ Muestra el porcentaje de reservas canceladas respecto al total registrado.
 Información mostrada
 Porcentaje de cancelación del periodo.
 
+<img width="1002" height="491" alt="image" src="https://github.com/user-attachments/assets/4a7356dd-6fbf-4d42-80f1-65a2789f24c0" />
+
+
+**Tendencia de Ingresos Mensuales**
+
+El sistema presenta una gráfica de comportamiento mensual de ingresos.
+
+Objetivo de la gráfica
+
+Permitir al usuario:
+
+* Analizar tendencias financieras.
+* Identificar temporadas altas o bajas.
+* Evaluar variaciones de ingresos.
+* Realizar seguimiento del desempeño mensual.
+
+Información visualizada
+
+* Meses del año.
+* Comportamiento de ingresos por mes.
+* Variaciones de tendencia.
+
+<img width="916" height="272" alt="image" src="https://github.com/user-attachments/assets/dd5719a1-bcc0-411a-b0b6-337a70aa0314" />
+
+
+**Reporte de Reservas y Ocupación**
+
+El módulo incluye una gráfica comparativa de reservas y ocupación, permitiendo visualizar el comportamiento operativo mensual del establecimiento.
+
+La gráfica facilita el análisis entre:
+
+* Total de reservas registradas.
+* Reservas confirmadas.
+* Variaciones mensuales de ocupación.
+
+<img width="895" height="323" alt="image" src="https://github.com/user-attachments/assets/c535cb32-c4d1-4b8c-970c-4e2c5b6147e5" />
+
+
+
+**Tabla Detallada de Ingresos Mensuales**
+
+El sistema presenta una tabla consolidada con el detalle mensual de ingresos y reservas registradas.
+
+Esta tabla permite realizar consultas rápidas y validar información operativa y financiera del periodo seleccionado.
+
+
+<img width="878" height="566" alt="image" src="https://github.com/user-attachments/assets/22f10dc8-af68-4e3c-9be6-730bc94cdf50" />
+
+
+
+
+
+
+
 
 
