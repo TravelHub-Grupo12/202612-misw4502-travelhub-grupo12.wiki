@@ -66,6 +66,21 @@ La pantalla principal permite visualizar información general de la operación.
 
 <img width="1295" height="895" alt="image" src="https://github.com/user-attachments/assets/de317e83-3fec-4180-a3b7-bb6f9bfba116" />
 
+6. Menú Principal
+
+El menú lateral permite navegar entre las funcionalidades del sistema.
+
+* Opciones disponibles
+* Inicio
+* Reservas
+* Inventario
+* Precios
+* Reportes de Ingresos
+* Editar perfil
+* Cerrar sesión
+
+<img width="303" height="895" alt="image" src="https://github.com/user-attachments/assets/02c38f78-84c0-4bdf-bddb-4e1f92b9cc1a" />
+
 
 
 
