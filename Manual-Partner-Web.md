@@ -81,8 +81,27 @@ El menú lateral permite navegar entre las funcionalidades del sistema.
 
 <img width="303" height="895" alt="image" src="https://github.com/user-attachments/assets/02c38f78-84c0-4bdf-bddb-4e1f92b9cc1a" />
 
+### 7. Gestión de Reservas
 
+El módulo de reservas permite consultar y administrar las reservas registradas en la plataforma.
 
+**Funcionalidades**
+
+* Consultar reservas.
+* Filtrar por fecha o estado.
+* Ver detalle de una reserva.
+* Actualizar información básica.
+* Validar estados de reserva.
+* Ver detalle de la reserva
+
+**Flujo básico**
+
+1. Ingrese al menú Reservas.
+2. Seleccione una reserva de la lista.
+3. Consulte la información detallada.
+4. Realice las acciones permitidas.
+
+<img width="1888" height="684" alt="image" src="https://github.com/user-attachments/assets/f0c5bb30-93e4-4c5b-bd1a-c4a5049a67ba" />
 
 
 
