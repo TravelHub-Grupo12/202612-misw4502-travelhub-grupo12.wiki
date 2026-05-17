@@ -1,1 +1,48 @@
-Manual Partner Web
+# Manual de Usuario – Partner Web
+# TravelHub
+
+## 1. Introducción
+
+El módulo Partner Web de TravelHub permite a hoteles y aliados gestionar la operación diaria relacionada con reservas, inventario, tarifas y reportes financieros desde una plataforma web centralizada.
+
+Este manual describe las funcionalidades principales disponibles para los usuarios del portal y los procedimientos básicos para su operación.
+
+## 2. Objetivo del Manual
+
+Brindar a los usuarios una guía práctica para:
+
+* Acceder al sistema.
+* Gestionar reservas.
+* Administrar inventario.
+* Configurar precios.
+* Consultar reportes de ingresos.
+* Gestionar su perfil y sesión.
+
+## 3. Requisitos de Acceso
+
+Antes de ingresar al sistema, el usuario debe contar con:
+
+* Usuario y contraseña asignados.
+* Conexión a internet.
+* Navegador actualizado:
+* Google Chrome
+* Microsoft Edge
+* Mozilla Firefox
+
+## 4. Inicio de Sesión
+
+### 4.1 Acceso al Portal
+
+1. Ingrese a la URL oficial del portal Partner Web.
+> https://d2yl8318vn17pp.cloudfront.net/
+2. Digite su correo o nombre de usuario.
+> [admin@hotel1.com](mailto:admin@hotel1.com)
+3. Ingrese la contraseña.
+> Hotel123!
+4. Presione el botón Iniciar sesión.
+
+<img width="776" height="663" alt="image" src="https://github.com/user-attachments/assets/bcb17ef1-9397-48f9-b577-e2a33c79e991" />
+
+
+
+
