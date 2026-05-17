@@ -8,7 +8,6 @@ Bienvenido a la aplicación móvil de TravelHub. Esta aplicación le permite bus
 
 La aplicación cuenta con las siguientes funcionalidades principales:
 
-- **Autenticación de Usuario:** Inicie sesión o regístrese para acceder a todas las funcionalidades.
 - **Búsqueda de Hoteles:** Busque hoteles por ciudad y fechas.
 - **Ver Detalles del Hotel:** Vea información detallada de cada hotel, incluyendo habitaciones disponibles.
 - **Reservar Habitación:** Realice reservas de habitaciones de forma segura.
