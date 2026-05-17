@@ -84,3 +84,10 @@
 * [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-6)
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-6)
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-6)
+
+
+## Semana 7
+
+
+### Avance Semanal
+
