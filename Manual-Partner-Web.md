@@ -43,6 +43,19 @@ Antes de ingresar al sistema, el usuario debe contar con:
 
 <img width="776" height="663" alt="image" src="https://github.com/user-attachments/assets/bcb17ef1-9397-48f9-b577-e2a33c79e991" />
 
+### 4.2 Cierre de Sesión
+
+Para cerrar sesión:
+
+Diríjase al menú lateral.
+Seleccione la opción Cerrar sesión.
+
+
+<img width="714" height="890" alt="image" src="https://github.com/user-attachments/assets/42a49974-dd07-44f6-bb0a-3a4977c9d6d0" />
+
+
+
+
 
 
 
