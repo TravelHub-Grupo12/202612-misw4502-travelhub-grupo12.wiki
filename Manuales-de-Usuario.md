@@ -18,7 +18,7 @@ Manual orientado a hoteles, aliados y operadores para la administración de disp
 
 ### Aplicaciones Móviles
 
-Móvil travelhub
+[Manual Móvil travelhub](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manual-M%C3%B3vil-travelhub)
 
 Manual de uso de la aplicación móvil para operación y consulta desde dispositivos móviles.
 
