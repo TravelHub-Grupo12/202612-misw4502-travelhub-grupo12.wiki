@@ -6,13 +6,16 @@ Los manuales incluyen procedimientos básicos, descripción de funcionalidades y
 
 ## Menú de Instructivos de Usuario
 
-Plataformas Web
-User Web
+### Plataformas Web:
+
+**User Web**
 Manual dirigido a usuarios finales para la gestión de reservas, consultas y funcionalidades generales del portal.
-Partner Web
+
+**Partner Web**
 Manual orientado a hoteles, aliados y operadores para la administración de disponibilidad, tarifas, reservas y procesos operativos.
 
-Aplicaciones Móviles
+### Aplicaciones Móviles
+
 Móvil travelhub
 Manual de uso de la aplicación móvil para operación y consulta desde dispositivos móviles.
 
