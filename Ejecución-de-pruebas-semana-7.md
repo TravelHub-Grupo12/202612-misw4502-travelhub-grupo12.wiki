@@ -35,3 +35,13 @@ Todos los microservicios backend pasaron exitosamente sus pruebas y cumplieron l
 
 
 
+### Pruebas E2E
+
+<img width="1500" height="423" alt="image" src="https://github.com/user-attachments/assets/b0f87de3-6831-40ca-b35e-b9ad1770d7af" />
+
+
+<img width="1254" height="369" alt="image" src="https://github.com/user-attachments/assets/e5693258-e98a-4481-b7b2-b3fe6935fcf7" />
+
+
+
+
