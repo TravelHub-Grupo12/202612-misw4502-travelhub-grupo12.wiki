@@ -8,3 +8,20 @@ Todos los microservicios backend pasaron exitosamente sus pruebas y cumplieron l
 ## **AuthService: 97.84%**
 
 <img width="897" height="714" alt="image" src="https://github.com/user-attachments/assets/0692d13a-9809-447d-8dff-ddac5dd30579" />
+
+## **Booking: 85.05%**
+
+<img width="933" height="713" alt="image" src="https://github.com/user-attachments/assets/06a53f97-3e5e-4c14-a99a-e70bbe122530" />
+
+
+## **Notification: 98.88%**
+
+<img width="1001" height="716" alt="image" src="https://github.com/user-attachments/assets/b0a11e6a-44c2-4ec2-866d-5bf9ae6c9e1a" />
+
+## **Partner Management: 94.30%**
+
+<img width="1061" height="725" alt="image" src="https://github.com/user-attachments/assets/a1780cb4-3929-4e95-ab0e-37e1f1a449a2" />
+
+
+
+
