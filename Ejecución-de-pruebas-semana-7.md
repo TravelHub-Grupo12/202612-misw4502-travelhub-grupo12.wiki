@@ -22,6 +22,10 @@ Todos los microservicios backend pasaron exitosamente sus pruebas y cumplieron l
 
 <img width="1061" height="725" alt="image" src="https://github.com/user-attachments/assets/a1780cb4-3929-4e95-ab0e-37e1f1a449a2" />
 
+## **Payment: 85.03%**
+<img width="1013" height="719" alt="image" src="https://github.com/user-attachments/assets/c2055cbc-e0a8-406e-9859-41a2b949e51a" />
+
+
 
 
 
