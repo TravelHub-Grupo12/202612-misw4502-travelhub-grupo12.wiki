@@ -66,7 +66,7 @@ La pantalla principal permite visualizar información general de la operación.
 
 <img width="1295" height="895" alt="image" src="https://github.com/user-attachments/assets/de317e83-3fec-4180-a3b7-bb6f9bfba116" />
 
-6. Menú Principal
+### 6. Menú Principal
 
 El menú lateral permite navegar entre las funcionalidades del sistema.
 
@@ -104,6 +104,94 @@ El módulo de reservas permite consultar y administrar las reservas registradas 
 <img width="1888" height="684" alt="image" src="https://github.com/user-attachments/assets/f0c5bb30-93e4-4c5b-bd1a-c4a5049a67ba" />
 
 
+### 8. Gestión de Inventario
+
+El módulo de inventario permite administrar la disponibilidad de habitaciones o servicios.
+
+
+### 9. Gestión de Precios
+
+El módulo de precios permite configurar tarifas disponibles en la plataforma.
+
+**Funcionalidades**
+
+* Consultar tarifas.
+* Actualizar precios.
+* Configurar precios por temporada.
+* Aplicar cambios tarifarios.
+
+**Flujo básico**
+
+1. Ingrese al menú Precios.
+2. Seleccione la tarifa a modificar.
+3. Actualice el valor correspondiente.
+4. Guarde la configuración.
+
+<img width="1872" height="869" alt="image" src="https://github.com/user-attachments/assets/bceb1174-74b5-475d-9e72-4e37304ffc6a" />
+
+
+### 10. Reportes de Ingresos
+
+El módulo Reportes de Ingresos permite visualizar información financiera y operativa relacionada con las reservas realizadas en la plataforma.
+
+A través de esta sección, los socios pueden consultar métricas generales, tendencias mensuales e indicadores de desempeño para apoyar el seguimiento administrativo y contable de su operación.
+
+**Funcionalidades**
+
+El módulo incluye las siguientes funcionalidades:
+
+* Consulta de ingresos por rango de fechas.
+* Visualización de indicadores operativos.
+* Seguimiento de reservas confirmadas.
+* Consulta de tasa de cancelación.
+* Visualización gráfica de tendencias mensuales.
+* Exportación de reportes.
+
+**Flujo básico**
+
+En la parte superior del módulo se encuentra el filtro de fechas, el cual permite consultar información específica por periodos de tiempo.
+
+Campos disponibles
+
+* Desde: Fecha inicial de consulta.
+* Hasta: Fecha final de consulta.
+
+Procedimiento
+
+* Seleccione la fecha inicial.
+* Seleccione la fecha final.
+* El sistema actualizará automáticamente la información consultada.
+
+El sistema presenta tarjetas informativas con métricas relevantes de la operación.
+
+**Ingresos Totales**
+
+Muestra el valor acumulado de ingresos generados durante el periodo consultado.
+
+Información mostrada
+Valor total de ingresos.
+Variación porcentual respecto al periodo anterior.
+
+**Total de Reservas**
+
+Indica la cantidad total de reservas registradas en el rango seleccionado.
+
+Información mostrada
+Número total de reservas generadas.
+
+**Reservas Confirmadas**
+
+Presenta la cantidad de reservas que actualmente se encuentran confirmadas.
+
+Información mostrada
+Número total de reservas confirmadas.
+
+**Tasa de Cancelación**
+
+Muestra el porcentaje de reservas canceladas respecto al total registrado.
+
+Información mostrada
+Porcentaje de cancelación del periodo.
 
 
 
