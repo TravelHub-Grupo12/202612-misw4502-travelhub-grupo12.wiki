@@ -53,6 +53,19 @@ Seleccione la opción Cerrar sesión.
 
 <img width="714" height="890" alt="image" src="https://github.com/user-attachments/assets/42a49974-dd07-44f6-bb0a-3a4977c9d6d0" />
 
+### 5. Página de Inicio
+
+La pantalla principal permite visualizar información general de la operación.
+
+* Funcionalidades principales
+* Resumen operativo.
+* Información del token o sesión activa.
+* Accesos rápidos.
+* Notificaciones importantes.
+
+
+<img width="1906" height="890" alt="image" src="https://github.com/user-attachments/assets/9d93f187-ec8d-4040-b316-0eced9ae9003" />
+
 
 
 
