@@ -6,6 +6,13 @@ Este reporte detalla la cobertura de pruebas unitarias para la aplicación web d
 
 ## Métricas de Cobertura
 
+- **Sentencias (Statements):** 90.35% (1751/1938)
+- **Ramas (Branches):** 80.93% (692/855)
+- **Funciones:** 88.53% (417/471)
+- **Líneas:** 90.93% (1656/1821)
+
+## Resultados de las Pruebas
+
 - **Pruebas Ejecutadas:** 392
 - **Pruebas Exitosas:** 392
 - **Estado de Ejecución:** Satisfactorio
