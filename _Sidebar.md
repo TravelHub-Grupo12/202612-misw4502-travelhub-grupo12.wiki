@@ -92,4 +92,8 @@
 * [Manuales de Usuario](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manuales-de-Usuario)
 
 ### Avance Semanal
-
+* [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-7)
+* [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-7)
+* [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
+* [Release Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
+* [Code Coverage ](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Code-Coverage-Semana-7)
