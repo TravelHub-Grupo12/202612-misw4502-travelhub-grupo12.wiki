@@ -6,7 +6,7 @@
 
 A través del cruce de variables de los cuadrantes **LESS** y **STOP**, se diagnostican los tres dolores estructurales del equipo:
 
-### Diagnóstico A: El Síndrome del Fin de Sprint (Efecto "Hockey Stick")
+### Diagnóstico A: El Síndrome del Fin de Sprint 
 * **Síntomas:** Entregas en el último momento, despliegues de último minuto y validaciones críticas al final del sprint.
 * **Causa Raíz:** Falta de un flujo continuo de valor. El equipo tiende a trabajar en silos durante la primera mitad del sprint y consolida todo al final. Esto satura el pipeline de pruebas (QA) y el proceso de despliegue, destruyendo la predictibilidad.
 
