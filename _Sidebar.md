@@ -97,11 +97,11 @@
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
 * [Release Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
 * [Code Coverage ](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Code-Coverage-Semana-7)
-  * [authservice](s7-authservice)
-  * [booking]
-  * [catalog]
-  * [search]
-  * [mobile]
-  * [partner]
-  * [user]
+  * [authservice](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/authservice-coverage-report)
+  * [booking](s7-booking)
+  * [catalog](s7-catalog)
+  * [search](s7-search)
+  * [mobile](s7-mobile)
+  * [partner](s7-partner)
+  * [user](s7-user)
 * [Retrospectiva](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Retrosectiva-Semana-7)
