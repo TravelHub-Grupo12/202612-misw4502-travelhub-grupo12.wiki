@@ -7,5 +7,5 @@ HU-Movil-11: Notificación push al confirmación de reserva y HU-Movil-13: Gener
 <img alt="image" src="https://github.com/user-attachments/assets/891136e6-c1e2-414d-a944-3165b545cccd" />
 
 # Incidencias Pendientes
-<img alt="image" src="https://github.com/user-attachments/assets/891136e6-c1e2-414d-a944-3165b545cccd" />
+<img alt="image" src="https://github.com/user-attachments/assets/e0182533-3a51-479e-bda0-aa0fd44e47ff" />
 
