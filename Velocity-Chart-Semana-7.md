@@ -1,3 +1,5 @@
+[Jira - Velocity Chart](https://202611-misw4501-proyecto-final-grupo12.atlassian.net/jira/software/projects/SCRUM/boards/1/reports/velocity)
+
 El Velocity Chart del cierre del Sprint 3 permite evaluar la capacidad final de ejecución del equipo durante todo el desarrollo del MVP de TravelHub.
 
 Al tratarse del último sprint del proyecto, esta métrica no solo refleja productividad, sino también la capacidad real del equipo para transformar historias planificadas en funcionalidades completamente terminadas y entregables.
