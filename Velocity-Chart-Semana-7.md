@@ -35,3 +35,4 @@ El cierre del Sprint 3 evidencia un resultado exitoso para el proyecto. Aunque a
 - **Estado actual:** Sprint 4 en progreso (u omitido si ya terminó pero no se marcaron las historias).
 
 ## Gráfico
+<img width="784" height="491" alt="Screenshot 2026-05-17 at 11 34 17 PM" src="https://github.com/user-attachments/assets/ef21e65b-abaf-41e2-a3c6-c126659bd6f3" />
