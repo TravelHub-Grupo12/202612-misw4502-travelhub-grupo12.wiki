@@ -15,3 +15,27 @@ El comportamiento diario de la velocidad muestra una tendencia estable durante g
 <img width="363" height="218" alt="image" src="https://github.com/user-attachments/assets/2fb34417-a04a-4165-82b1-25a5e41a8a24" />
 
 El cierre del Sprint 3 evidencia un resultado exitoso para el proyecto. Aunque algunas funcionalidades complementarias no lograron completarse totalmente, el MVP entregado cubre las capacidades estratégicas más importantes de TravelHub y demuestra la viabilidad funcional y técnica de la solución propuesta.
+
+
+
+---
+# Release Burndown Chart - Project SCRUM
+
+| Sprint | Story Points Planned | Story Points Completed | Story Points Remaining |
+| :--- | :---: | :---: | :---: |
+| **Inicio** | - | - | **170.0** |
+| Sprint 1 | 34.0 | 34.0 | 136.0 |
+| Sprint 2 | 34.0 | 34.0 | 102.0 |
+| Sprint 3 | 94.0 | 94.0 | 8.0 |
+| Sprint 4 | 8.0 | 0.0 | 8.0 |
+| Backlog | 0.0 | 0.0 | 8.0 |
+
+## Resumen de Progreso
+- **Total de puntos en el Release:** 170.0
+- **Puntos completados:** 162.0
+- **Puntos pendientes:** 8.0
+- **Estado actual:** Sprint 4 en progreso (u omitido si ya terminó pero no se marcaron las historias).
+
+## Gráfico
+<img width="784" height="491" alt="Screenshot 2026-05-17 at 11 34 17 PM" src="https://github.com/user-attachments/assets/ef21e65b-abaf-41e2-a3c6-c126659bd6f3" />
+
