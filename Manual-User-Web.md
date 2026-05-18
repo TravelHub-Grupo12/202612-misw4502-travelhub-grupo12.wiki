@@ -32,7 +32,7 @@ Bienvenido al **Manual de Usuario de la Plataforma TravelHub**. Este documento h
 ### 1. Navegación Principal y Acceso Inicial
 La barra de navegación superior actúa como el centro de control global de la experiencia de usuario antes de iniciar sesión. Permite visualizar la identidad de la marca **TravelHub**, y dispone de menús desplegables dedicados a la internacionalización del portal, tales como el selector de idiomas y el selector de monedas locales (por defecto en Pesos Colombianos, COP). Asimismo, presenta un botón colapsable de accesibilidad con las opciones de "Registrarse" o "Iniciar sesión".
 
-> **Ubicación de la Captura:** `image_621864.png`
+<img  alt="image" src="https://github.com/user-attachments/assets/c35af85c-468b-4375-89af-d78fd09144bf" />
 
 ---
 
