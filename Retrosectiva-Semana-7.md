@@ -8,17 +8,16 @@ A través del cruce de variables de los cuadrantes **LESS** y **STOP**, se diagn
 
 ### Diagnóstico A: El Síndrome del Fin de Sprint 
 * **Síntomas:** Entregas en el último momento, despliegues de último minuto y validaciones críticas al final del sprint.
-* **Causa Raíz:** Falta de un flujo continuo de valor. El equipo tiende a trabajar en silos durante la primera mitad del sprint y consolida todo al final. Esto satura el pipeline de pruebas (QA) y el proceso de despliegue, destruyendo la predictibilidad.
+* **Causa Raíz:** Falta de un flujo continuo de valor. El equipo tiende a trabajar en silos durante la primera mitad del sprint y consolida todo al final. Esto satura el pipeline de pruebas (QA) y el proceso de despliegue.
 
 ### Diagnóstico B: Fricción en el Pipeline de Git y Deuda de Code Review
 * **Síntomas:** PRs esperando revisión más de un día, cambios simultáneos sobre los mismos componentes y falta de revisión de conflictos al mezclar ramas.
-* **Causa Raíz:** Ausencia de políticas claras de integración continua (CI) y acuerdos sobre el ciclo de vida de un Pull Request. Al no priorizar la revisión del trabajo de los compañeros (bloqueo técnico), el inventario de código sin integrar (*Work in Progress* - WIP técnico) crece desmedidamente.
+* **Causa Raíz:** No se están siguiendo los lineamientos de PR.
 
 
 ### Diagnóstico C: Desconexión Funcional y Falta de Refinamiento Anticipado
 * **Síntomas:** Falta de comunicación sobre HUs, necesidad de más sesiones con negocio y solicitud de mayor lectura del documento de planeación.
-* **Causa Raíz:** El equipo técnico está recibiendo Historias de Usuario con baja madurez conceptual o no les está dedicando el tiempo necesario para comprender los criterios de aceptación antes de empezar a picar código.
-
+* **Causa Raíz:** El equipo técnico está recibiendo Historias de Usuario con baja madurez conceptual o no les está dedicando el tiempo necesario para comprender los criterios de aceptación antes de empezar a escribir código.
 
 ---
 
