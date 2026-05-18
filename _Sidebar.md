@@ -97,7 +97,7 @@
 * [Velocity Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
 * [Release Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Velocity-Chart-Semana-7)
 * [Code Coverage ](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Code-Coverage-Semana-7)
-  * [authservice]()
+  * [authservice](s7-authservice)
   * [booking]
   * [catalog]
   * [search]
