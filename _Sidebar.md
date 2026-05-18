@@ -91,7 +91,7 @@
 * [Ejecución de pruebas semana 7](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Ejecuci%C3%B3n-de-pruebas-semana-7)
 * [Manuales de Usuario](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Manuales-de-Usuario)
 * [Documentación técnica](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Documentacion-tecnica)
-
+* [Accesos a ambientes semana 7](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Accesos-a-ambientes-semana-7)
 ### Avance Semanal
 * [Burndown Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Burndown-Chart-Semana-7)
 * [Value Chart](https://github.com/TravelHub-Grupo12/202612-misw4502-travelhub-grupo12/wiki/Value-Chart-Semana-7)
